@@ -2018,9 +2018,9 @@ dependencies = [
 
 [[package]]
 name = "vorpal-sdk"
-version = "0.6.0"
+version = "0.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "49a420f6ff5d2d72c57bb560bb2b6c5699bef65ec696568aa585b6a524a25e1c"
+checksum = "526fc0cf773cf1b6d213f7e3374ea794adbf561db7043077ef017ee00f57ef3c"
 dependencies = [
  "anyhow",
  "base64",
